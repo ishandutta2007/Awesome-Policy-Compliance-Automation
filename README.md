@@ -47,9 +47,9 @@ The **Policy & Compliance Automation** market is estimated at **$8.5B–$12B ARR
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Each badge links to the project's stargazers page.
+Sorted by GitHub_Stars (descending). Each badge links to the project's stargazers page.
 
-| # | Project | Stars | Description |
+| # | Project | GitHub_Stars | Description |
 |---|---------|-------|-------------|
 | 1 | **[Trivy](https://github.com/aquasecurity/trivy)** [![Trivy Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social)](https://github.com/aquasecurity/trivy/stargazers) | **40,288** ⭐ | Comprehensive security scanner: vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code, clouds. Policy-as-code via OPA/Rego. |
 | 2 | **[Casbin](https://github.com/apache/casbin)** [![Casbin Stars](https://img.shields.io/github/stars/apache/casbin?style=social)](https://github.com/apache/casbin/stargazers) | **20,553** ⭐ | Authorization library supporting ACL, RBAC, ABAC, and more. Multi-language (Go, Java, Node, Python, PHP, Rust, .NET). Policy-as-code for access control. |
@@ -69,11 +69,11 @@ Sorted by GitHub stars (descending). Each badge links to the project's stargazer
 | 16 | **[jccyberx/Cybether](https://github.com/jccyberx/Cybether)** [![Cybether Stars](https://img.shields.io/github/stars/jccyberx/Cybether?style=social)](https://github.com/jccyberx/Cybether/stargazers) | **97** ⭐ | Modern open-source Cybersecurity GRC dashboard. Risk management, compliance tracking, policy management, audit trails. |
 | 17 | **[getprobo/probo](https://github.com/getprobo/probo)** [![Probo Stars](https://img.shields.io/github/stars/getprobo/probo?style=social)](https://github.com/getprobo/probo/stargazers) | **1,591** ⭐ | Open-source solutions for SOC2, GDPR, ISO27001. GraphQL API, evidence automation, control mapping, trust center. |
 
-> **Note**: Star counts fetched via GitHub API (Dec 2026). Badges use `style=social` and link to each repo's stargazers page. Projects cover policy-as-code (OPA, Kyverno, Cerbos), compliance automation (Comp AI, Trivy, Checkov), and GRC platforms (Probo, Unicis, GigaChad GRC).
+> **Note**: Stars_Counts fetched via GitHub API (Dec 2026). Badges use `style=social` and link to each repo's stargazers page. Projects cover policy-as-code (OPA, Kyverno, Cerbos), compliance automation (Comp AI, Trivy, Checkov), and GRC platforms (Probo, Unicis, GigaChad GRC).
 
 ### 🛠️ Additional Policy-as-Code & Compliance Frameworks
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[IAM Policy Autopilot](https://github.com/awslabs/iam-policy-autopilot)** [![Stars](https://img.shields.io/github/stars/awslabs/iam-policy-autopilot?style=social)](https://github.com/awslabs/iam-policy-autopilot/stargazers) | 508 ⭐ | AWS IAM policy generation via static analysis. CLI + MCP server for AI coding assistants. |
 | **[Selefra](https://github.com/selefra/selefra)** [![Stars](https://img.shields.io/github/stars/selefra/selefra?style=social)](https://github.com/selefra/selefra/stargazers) | 543 ⭐ | Multi-cloud/SaaS policy-as-code with natural language analysis (OpenAI-powered). |
@@ -88,7 +88,7 @@ Sorted by GitHub stars (descending). Each badge links to the project's stargazer
 
 1. **Fork** the repo 🍴
 2. **Add/edit** entries in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, pricing/free tier (SaaS), stars (OSS), category
+3. **Include**: name, link, 1–2 sentence description, pricing/free tier (SaaS), GitHub_Stars (OSS), category
 4. **Submit PR** with a short explanation ✨
 5. **Star** the repo if you find it useful! ⭐
 
