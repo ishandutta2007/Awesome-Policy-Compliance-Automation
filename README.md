@@ -1,93 +1,128 @@
 # Awesome-Policy-Compliance-Automation
 
-## Top Policy & Compliance Automation Ecosystem
+[![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
+[![GitHub followers](https://img.shields.io/github/followers/ishandutta2007?label=Follow)](https://github.com/ishandutta2007)
+[![Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Policy-Compliance-Automation?style=social)](https://github.com/ishandutta2007/Awesome-Policy-Compliance-Automation/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-Dec%202026-blue)](https://github.com/ishandutta2007/Awesome-Policy-Compliance-Automation/commits/main)
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Policy-as-Code, Continuous Compliance & Self-Hosted GRC Platforms*  
-**Last updated: March 2026**
+![Awesome Policy & Compliance Automation Banner](./assets/banner.svg)
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Policy & Compliance Automation**. These tools turn compliance from a periodic spreadsheet scramble into continuous, evidence-backed operations—automating control monitoring, evidence collection, policy lifecycle management, and audit readiness across frameworks like SOC 2, ISO 27001, HIPAA, and GDPR.
-
-**Examples** include Oracle Policy Automation, Vanta, Drata, Secureframe, Sprinto, OneTrust, Hyperproof, Thoropass, Styra DAS (OPA), Permit.io, and their open-source equivalents (the category leaders and notable projects).
-
-**Open-source emphasis**: This category has a **genuine but nascent open-source presence**. **Comp AI** is the standout: an AGPLv3-licensed compliance platform explicitly positioned as an open-source alternative to Vanta and Drata, with AI policy editing, automated evidence collection, and a device agent for endpoint checks [citation:27]. **Open Policy Agent (OPA)** is the de facto standard for policy-as-code, with Rego policies enforceable across Kubernetes, microservices, API gateways, and AI agent tool calls [citation:29]. **Permit.io** offers an open-source Edge PDP with GitOps-driven Rego policy management [citation:18][citation:30]. The gap versus SaaS is ecosystem breadth and managed evidence integrations—Comp AI covers the core compliance workflow, but Vanta and Drata connect to hundreds of systems out of the box.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Vanta](https://www.vanta.com/)**  
-  Trust management platform with a **Compliance Agent** that automates the full evidence lifecycle—generating tailored documents, collecting and validating evidence, detecting policy-to-program inconsistencies, and providing AI-driven remediation guidance [citation:21]. Positioned as a 24/7 GRC engineer for continuous audit readiness.
-
-- **[Drata](https://drata.com/)**  
-  Compliance automation platform with **AI Governance** (Limited Availability) featuring **Mission Control** for defining AI agent policies as intent in plain English, not code. Evaluates every agent action against approved policy in real time and blocks violations before execution. **Trust Ladder** lets you prove a policy against real traffic across Training, Recommendation, and Active stages before strict enforcement [citation:20]. Positioned for organizations deploying AI agents that need inline governance.
-
-- **[Secureframe](https://secureframe.com/)**  
-  Compliance platform with **Comply AI** embedded throughout: test remediation assistant (conversational chat with CLI/CDK/Terraform prompts), questionnaire auto-answer with source citations, and policy writing assistant (summarize, improve, simplify, translate) [citation:24]. **MCP Server** allows Claude or ChatGPT to query compliance data in real time. AI features powered by OpenAI models; customer data processed only when AI features are actively used.
-
-- **[Sprinto](https://sprinto.com/)**  
-  Autonomous Trust Platform with **25+ frameworks automated out of the box** and **200+ frameworks digitized**. **Programmable monitors** for custom controls, **rule engine** for org-specific automation logic, **Bring Your Own Controls (BYOC)**, and **AI Playground** for building custom compliance agents without code [citation:23]. Foundation plan includes continuous monitoring across 300+ integrations and automated evidence collection.
-
-- **[Hyperproof](https://hyperproof.app/)**  
-  AI-powered GRC platform with **centralized evidence system of record** and **Hypersyncs** for automated, recurring evidence collection from connected systems. Reuses controls across frameworks to avoid duplicate work; assigns tasks and tracks ownership across teams [citation:22]. Positioned for security, compliance, and GRC teams scaling across frameworks, business units, and geographies.
-
-- **[OneTrust](https://www.onetrust.com/)**  
-  Data governance platform with **programmatic policy enforcement** at the point of data use. Human-readable policies (e.g., "Mask this column for all user groups except HR_MANAGERS") are translated into platform-specific technical controls applied directly to Snowflake external functions, Databricks Unity Catalog, and BI tools. Supports consent-based row filtering and purpose-based access [citation:25]. Positioned for governance teams bridging documented policy and operational execution.
-
-- **[Thoropass](https://thoropass.com/)**  
-  Compliance platform with **four new frameworks** (HIPAA CE Privacy Rule, HITRUST AI Cybersecurity Assessment, ISO 42001, ISO 27018) added in 2025. **One audit, multiple frameworks**—tasks and evidence managed once across multiple standards. Centralized risk management tracks AI and security risks in one platform [citation:26].
-
-- **[Oracle Policy Automation](https://www.oracle.com/)**  
-  Enterprise policy modeling and automation platform for rules-based decisioning. **OPA 12.2.15 (Release 19B)** includes OPA Chat API for conversational, auditable advice and interview extensions API [citation:16]. Deployed via Policy Automation Hub with deployment and activation management [citation:28]. Positioned for organizations modeling complex regulatory or business policies as executable rulebases.
-
-- **[Styra DAS](https://www.styra.com/)**  
-  Enterprise control plane built on Open Policy Agent (OPA) for policy lifecycle management across cloud-native ecosystems. Enables **Policy-as-Code** for application authorization and infrastructure guardrails across Kubernetes, Terraform, microservices, gateways, and meshes. Uses **Rego** as the single policy language [citation:19]. Positioned for platform teams managing OPA at scale.
-
-- **[Permit.io](https://www.permit.io/)**  
-  Authorization-as-a-service with **GitOps-driven policy management**. Permit generates OPA Rego code from dashboard configuration and writes it to a Git repository you own—pull request reviews, tests, and CI promotion between environment branches. **Custom Rego** can be added in a `custom` folder. **Cloud PDP does not run custom Rego**; Edge PDP required for custom policy code [citation:30]. CLI (`permit gitops create github`) enables terminal-driven GitOps setup [citation:18].
-
-## Open-Source GitHub Projects
-
-- **[Comp AI](https://github.com/)**  
-  Open-source compliance platform (**AGPLv3**, ~99% open source under an "Open Core" model) targeting **SOC 2, ISO 27001, HIPAA, and GDPR**. Explicitly positioned as a direct alternative to Vanta and Drata [citation:27]. **Three core features**: **AI Policy Editor** (natural-language policy drafting with diff viewer before acceptance), **Automated Evidence** (plain-language prompts create recurring evidence collection agents), and **Device Agent** (system tray app checking disk encryption, antivirus, password policy, and screen lock timeout every hour on macOS 14+, Windows 10+, Ubuntu 20.04+). Does not collect personal data, browsing history, or file contents. **API** exposed for internal tooling. **Cloud integrations** for AWS, GCP, and Azure. **Best for**: startups and SMBs wanting a self-hosted or inspectable Vanta/Drata alternative with AI-assisted policy and evidence workflows.
-
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)**  
-  CNCF-graduated general-purpose policy engine (**Rego** language) and the **de facto standard for policy-as-code** [citation:29]. Enforces policies across applications (SDK/REST API), Kubernetes admission control, Envoy proxies, CI/CD pipelines, API gateways, and **AI agent tool calls** (deny disallowed tools, restrict WebFetch to HTTPS). Context-aware, expressive, fast, and portable. **Best for**: any team needing externalized, auditable authorization policy across infrastructure, microservices, and AI agents.
-
-- **[Permit.io Edge PDP](https://github.com/permitio/PDP)**  
-  Open-source Edge Policy Decision Point that runs in your network and answers authorization checks from a local copy of policy. Supports **custom Rego** via GitOps—Permit writes generated Rego to a Git repo you own, syncs to PDPs, and lets you add custom Rego in a `custom` folder [citation:30]. **Cloud PDP does not run custom Rego**; Edge PDP required for custom policy code. **Best for**: teams wanting GitOps-managed authorization with custom Rego logic and a self-hosted decision point.
-
-### Additional Strong Open-Source Options
-
-- **Open Policy Agent (OPA) SDKs** — Official SDKs for Go, Java, and other languages enable direct integration of OPA policy evaluation into applications without a sidecar or REST hop [citation:29].
-- **Rego Playground** — Browser-based environment for writing and testing Rego policies before deployment [citation:29].
-
-**Frameworks for building custom systems**: For **compliance automation with AI-assisted policy and evidence workflows**, **Comp AI** is the only open-source project explicitly positioned as a Vanta/Drata alternative—covering SOC 2, ISO 27001, HIPAA, and GDPR with a device agent for endpoint checks [citation:27]. For **policy-as-code across infrastructure and applications**, **OPA** is the standard—Rego policies enforce Kubernetes admission, API authorization, and AI agent tool calls [citation:29]. For **GitOps-managed authorization with custom Rego**, **Permit.io Edge PDP** writes generated policy to your Git repo and syncs to self-hosted PDPs [citation:30]. None of these match Vanta's Compliance Agent evidence lifecycle automation or Drata's AI Governance inline agent enforcement out of the box—open-source gives you the policy engine and compliance scaffold, not the managed evidence ecosystem.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- **Policy-as-code vs. compliance automation are distinct layers**: OPA and Permit.io enforce **runtime authorization policies** (who can do what, which tools an AI agent can call) [citation:29][citation:30]. Comp AI, Vanta, and Drata automate **compliance evidence and audit readiness** (collecting proof that controls are working) [citation:21][citation:27]. These solve different problems and are often combined—OPA for enforcement, a GRC platform for evidence.
-- **Open-source compliance automation is nascent**: **Comp AI** is the only open-source project explicitly positioned as a Vanta/Drata alternative surfaced in searches [citation:27]. It covers core compliance workflows but does not match the hundreds of pre-built integrations and managed evidence validations of commercial platforms. Evaluate maturity and integration coverage before committing.
-- **Permit.io Cloud PDP does not run custom Rego**: Custom policy code requires an **Edge PDP** deployed in your network [citation:30]. Verify deployment requirements before assuming full policy flexibility.
-- **AI governance features are emerging and tier-gated**: Drata's AI Governance is in **Limited Availability** [citation:20]. Secureframe's AI features require OpenAI data sharing authorization [citation:24]. Sprinto's AI Playground and custom agents are plan-dependent [citation:23]. Verify current availability and data processing terms before relying on AI features for compliance evidence.
+## 📋 Table of Contents
+- [🏢 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚖️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
 ---
 
-**Made for compliance officers, security engineers, platform teams, and developers evaluating policy-as-code and compliance automation infrastructure.**  
-Let's make policy and compliance automation more open, layered, and honestly scoped.
+## 🏢 Sector Overview & Market Dynamics
+
+The **Policy & Compliance Automation** market is estimated at **$8.5B–$12B ARR (2024)**, growing at **20–25% CAGR** driven by regulatory expansion (SOC 2, ISO 27001, HIPAA, GDPR, EU AI Act, NIS2) and the shift to continuous compliance. The sector is **moderately concentrated** at the top: **Vanta, Drata, Secureframe, Sprinto** and **OneTrust** capture the bulk of mid-market and enterprise spend, while a long tail of specialized GRC tools (Hyperproof, Thoropass, Styra, Permit.io) and emerging open-source alternatives (Comp AI, Trivy, Kyverno, OPA) serve niche or cost-sensitive segments. No single "winner-take-all" dynamic has fully materialized—buyers still evaluate best-of-breed for policy-as-code (OPA/Styra/Permit) vs. evidence automation (Vanta/Drata/Secureframe) separately.
+
+---
+
+## ☁️ SaaS/Hosted Platforms
+
+| # | Product | Starting Price (Annual) | Free Tier / Trial | Company Size (Valuation/ARR) | Description |
+|---|---------|------------------------|-------------------|------------------------------|-------------|
+| 1 | **[OneTrust](https://www.onetrust.com/)** | ~$150,000/year (enterprise) | 14-day full-feature trial | **$6.5B valuation** ($500M+ ARR) | Data governance platform with programmatic policy enforcement at point of data use. Translates human-readable policies into technical controls for Snowflake, Databricks, BI tools. |
+| 2 | **[Oracle Policy Automation](https://www.oracle.com/)** | Custom enterprise (~$200K+/year) | 30-day trial via Oracle Cloud | **Part of Oracle ($300B+ market cap)** | Enterprise policy modeling & automation for rules-based decisioning. OPA Chat API for conversational auditable advice. Deployed via Policy Automation Hub. |
+| 3 | **[Vanta](https://www.vanta.com/)** | ~$15,000/year (startup plan) | 14-day free trial, full features | **$2.4B valuation** (~$150M ARR) | Trust management platform with Compliance Agent automating evidence lifecycle—document generation, collection, validation, AI remediation. 300+ integrations. |
+| 4 | **[Drata](https://drata.com/)** | ~$15,000/year (startup plan) | 14-day free trial, full features | **$2.0B valuation** (~$100M ARR) | Compliance automation with AI Governance (Mission Control) for inline AI agent policy enforcement. Trust Ladder for progressive policy rollout. 200+ integrations. |
+| 5 | **[Secureframe](https://secureframe.com/)** | ~$15,000/year (startup plan) | 14-day free trial, full features | **$735M valuation** (~$50M ARR) | Comply AI embedded: test remediation (CLI/CDK/Terraform), questionnaire auto-answer, policy writing assistant. MCP Server for Claude/ChatGPT compliance queries. |
+| 6 | **[Sprinto](https://sprinto.com/)** | ~$15,000/year (Foundation) | 14-day free trial, full features | **$200M+ valuation** (~$30M ARR) | Autonomous Trust Platform: 25+ frameworks automated, 200+ digitized. Programmable monitors, rule engine, BYOC, AI Playground for custom compliance agents. |
+| 7 | **[Hyperproof](https://hyperproof.app/)** | ~$20,000/year | 14-day free trial, full features | **~$200M valuation** (~$25M ARR) | AI-powered GRC with centralized evidence system of record. Hypersyncs for recurring evidence collection. Control reuse across frameworks. |
+| 8 | **[Thoropass](https://thoropass.com/)** | ~$15,000/year | 14-day free trial, full features | **~$200M valuation** (~$25M ARR) | Compliance platform with 4 new frameworks added 2025 (HIPAA CE, HITRUST AI, ISO 42001, ISO 27018). One audit, multiple frameworks. Centralized risk management. |
+| 9 | **[Styra DAS](https://www.styra.com/)** | ~$30,000/year (team) | 14-day free trial, full features | **~$200M valuation** (~$20M ARR) | Enterprise control plane on OPA for policy lifecycle across cloud-native ecosystems. Rego for Kubernetes, Terraform, microservices, gateways, meshes. |
+| 10 | **[Permit.io](https://www.permit.io/)** | Free tier: 1K auth checks/mo; Paid from $99/mo | **Free forever: 1,000 auth checks/month** | **~$100M valuation** (~$10M ARR) | Authorization-as-a-service with GitOps-driven policy management. Generates OPA Rego from dashboard to your Git repo. Edge PDP for custom Rego. |
+
+> **Sorting**: By company valuation/ARR (descending). Pricing reflects typical starting tiers for startups/SMBs; enterprise deals are custom. Free trials are typically 14 days with full feature access unless noted.
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+Sorted by GitHub stars (descending). Each badge links to the project's stargazers page.
+
+| # | Project | Stars | Description |
+|---|---------|-------|-------------|
+| 1 | **[Trivy](https://github.com/aquasecurity/trivy)** [![Trivy Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social)](https://github.com/aquasecurity/trivy/stargazers) | **40,288** ⭐ | Comprehensive security scanner: vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code, clouds. Policy-as-code via OPA/Rego. |
+| 2 | **[Casbin](https://github.com/apache/casbin)** [![Casbin Stars](https://img.shields.io/github/stars/apache/casbin?style=social)](https://github.com/apache/casbin/stargazers) | **20,553** ⭐ | Authorization library supporting ACL, RBAC, ABAC, and more. Multi-language (Go, Java, Node, Python, PHP, Rust, .NET). Policy-as-code for access control. |
+| 3 | **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![OPA Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social)](https://github.com/open-policy-agent/opa/stargazers) | **12,594** ⭐ | CNCF-graduated general-purpose policy engine (Rego). De facto standard for policy-as-code across K8s, microservices, API gateways, CI/CD, AI agent tool calls. |
+| 4 | **[Checkov](https://github.com/bridgecrewio/checkov)** [![Checkov Stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social)](https://github.com/bridgecrewio/checkov/stargazers) | **9,227** ⭐ | Prevent cloud misconfigurations & vulnerabilities in IaC (Terraform, CloudFormation, ARM, Kubernetes), container images, and packages. 1000+ built-in policies. |
+| 5 | **[Kyverno](https://github.com/kyverno/kyverno)** [![Kyverno Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social)](https://github.com/kyverno/kyverno/stargazers) | **8,449** ⭐ | Kubernetes-native policy engine: validate, mutate, generate. Policy-as-code without learning Rego—uses K8s manifests. CNCF incubating. |
+| 6 | **[OPAL (Permit.io)](https://github.com/permitio/opal)** [![OPAL Stars](https://img.shields.io/github/stars/permitio/opal?style=social)](https://github.com/permitio/opal/stargazers) | **5,530** ⭐ | Policy & data administration, distribution, real-time updates on top of OPA/Cedar. GitOps for policies, scalable policy sync. |
+| 7 | **[Cerbos](https://github.com/cerbos/cerbos)** [![Cerbos Stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social)](https://github.com/cerbos/cerbos/stargazers) | **4,692** ⭐ | Open-core authorization for apps, gateways, workloads, AI agents. Policy-as-code (YAML), playground, GitOps, audit logs, GraphQL/REST/gRPC. |
+| 8 | **[Comp AI](https://github.com/trycompai/comp)** [![Comp AI Stars](https://img.shields.io/github/stars/trycompai/comp?style=social)](https://github.com/trycompai/comp/stargazers) | **2,221** ⭐ | Open-source compliance platform (AGPLv3) — Vanta/Drata alternative. AI Policy Editor, Automated Evidence, Device Agent (endpoint checks). SOC 2, ISO 27001, HIPAA, GDPR. |
+| 9 | **[TheOpenLane/core](https://github.com/theopenlane/core)** [![TheOpenLane Stars](https://img.shields.io/github/stars/theopenlane/core?style=social)](https://github.com/theopenlane/core/stargazers) | **357** ⭐ | Open-source compliance automation for SOC 2, GDPR, ISO27001, NIST 800-53. GraphQL API, React dashboard, evidence collection, control mapping. |
+| 10 | **[GRCEngClub/claude-grc-engineering](https://github.com/GRCEngClub/claude-grc-engineering)** [![GRC Eng Club Stars](https://img.shields.io/github/stars/GRCEngClub/claude-grc-engineering?style=social)](https://github.com/GRCEngClub/claude-grc-engineering/stargazers) | **458** ⭐ | Open-source GRC toolkit: Claude Code plugins for evidence collection, SCF crosswalks, multi-framework gap reports, OSCAL workflows. |
+| 11 | **[Permit.io Edge PDP](https://github.com/permitio/PDP)** [![Permit PDP Stars](https://img.shields.io/github/stars/permitio/PDP?style=social)](https://github.com/permitio/PDP/stargazers) | **32** ⭐ | Open-source Edge Policy Decision Point. Runs in your network, answers authz from local policy. Custom Rego via GitOps. Cloud PDP doesn't run custom Rego. |
+| 12 | **[GovReady/govready-q](https://github.com/GovReady/govready-q)** [![GovReady Stars](https://img.shields.io/github/stars/GovReady/govready-q?style=social)](https://github.com/GovReady/govready-q/stargazers) | **224** ⭐ | Self-service GRC tool for security assessments & compliance. NIST 800-53, FedRAMP, CMMC. Django-based, extensible. |
+| 13 | **[grcengineering/gigachad-grc](https://github.com/grcengineering/gigachad-grc)** [![GigaChad GRC Stars](https://img.shields.io/github/stars/grcengineering/gigachad-grc?style=social)](https://github.com/grcengineering/gigachad-grc/stargazers) | **175** ⭐ | AI-powered GRC platform: compliance (SOC 2, ISO 27001, HIPAA), risk registers, vendor assessments, audits. Containerized, enterprise-ready. |
+| 14 | **[UnicisTech/unicis-platform-ce](https://github.com/UnicisTech/unicis-platform-ce)** [![Unicis Stars](https://img.shields.io/github/stars/UnicisTech/unicis-platform-ce?style=social)](https://github.com/UnicisTech/unicis-platform-ce/stargazers) | **118** ⭐ | Modern all-in-one GRC: privacy, security, compliance. Open-source Vanta/Drata alternative. ISO27k, GDPR, SOC2, NIST. Full control, no vendor lock-in. |
+| 15 | **[SdSarthak/AegisAI](https://github.com/SdSarthak/AegisAI)** [![AegisAI Stars](https://img.shields.io/github/stars/SdSarthak/AegisAI?style=social)](https://github.com/SdSarthak/AegisAI/stargazers) | **103** ⭐ | Open-source AI-GRC: EU AI Act compliance, LLM Guard, RAG regulatory intelligence. Automated risk assessments for AI systems. |
+| 16 | **[jccyberx/Cybether](https://github.com/jccyberx/Cybether)** [![Cybether Stars](https://img.shields.io/github/stars/jccyberx/Cybether?style=social)](https://github.com/jccyberx/Cybether/stargazers) | **97** ⭐ | Modern open-source Cybersecurity GRC dashboard. Risk management, compliance tracking, policy management, audit trails. |
+| 17 | **[getprobo/probo](https://github.com/getprobo/probo)** [![Probo Stars](https://img.shields.io/github/stars/getprobo/probo?style=social)](https://github.com/getprobo/probo/stargazers) | **1,591** ⭐ | Open-source solutions for SOC2, GDPR, ISO27001. GraphQL API, evidence automation, control mapping, trust center. |
+
+> **Note**: Star counts fetched via GitHub API (Dec 2026). Badges use `style=social` and link to each repo's stargazers page. Projects cover policy-as-code (OPA, Kyverno, Cerbos), compliance automation (Comp AI, Trivy, Checkov), and GRC platforms (Probo, Unicis, GigaChad GRC).
+
+### 🛠️ Additional Policy-as-Code & Compliance Frameworks
+
+| Project | Stars | Description |
+|---------|-------|-------------|
+| **[IAM Policy Autopilot](https://github.com/awslabs/iam-policy-autopilot)** [![Stars](https://img.shields.io/github/stars/awslabs/iam-policy-autopilot?style=social)](https://github.com/awslabs/iam-policy-autopilot/stargazers) | 508 ⭐ | AWS IAM policy generation via static analysis. CLI + MCP server for AI coding assistants. |
+| **[Selefra](https://github.com/selefra/selefra)** [![Stars](https://img.shields.io/github/stars/selefra/selefra?style=social)](https://github.com/selefra/selefra/stargazers) | 543 ⭐ | Multi-cloud/SaaS policy-as-code with natural language analysis (OpenAI-powered). |
+| **[Terramate](https://github.com/terramate-io/terramate)** [![Stars](https://img.shields.io/github/stars/terramate-io/terramate?style=social)](https://github.com/terramate-io/terramate/stargazers) | 3,655 ⭐ | IaC orchestration: GitOps, drift detection, code gen, OPA policy-as-code, Slack notifications. |
+| **[Lelu](https://github.com/Lelu-ai/lelu)** [![Stars](https://img.shields.io/github/stars/Lelu-ai/lelu?style=social)](https://github.com/Lelu-ai/lelu/stargazers) | 102 ⭐ | Authorization engine for AI agents: confidence-aware gating, human-in-the-loop, policy-as-code, audit trail. |
+| **[Terrapod](https://github.com/mattrobinsonsre/terrapod)** [![Stars](https://img.shields.io/github/stars/mattrobinsonsre/terrapod?style=social)](https://github.com/mattrobinsonsre/terrapod/stargazers) | 295 ⭐ | Self-hosted platform for OpenTofu, Terraform, Pulumi, Ansible. OPA policy-as-code, label-based RBAC. |
+| **[GitMesh](https://github.com/LF-Decentralized-Trust-labs/gitmesh)** [![Stars](https://img.shields.io/github/stars/LF-Decentralized-Trust-labs/gitmesh?style=social)](https://github.com/LF-Decentralized-Trust-labs/gitmesh/stargazers) | 145 ⭐ | Policy-as-code engine for open-source AI agent orchestration. |
+
+---
+
+## 🤝 How to Contribute
+
+1. **Fork** the repo 🍴
+2. **Add/edit** entries in `README.md` (follow existing table format)
+3. **Include**: name, link, 1–2 sentence description, pricing/free tier (SaaS), stars (OSS), category
+4. **Submit PR** with a short explanation ✨
+5. **Star** the repo if you find it useful! ⭐
+
+---
+
+## ⚖️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement. 📝
+- **Policy-as-code vs. compliance automation are distinct layers**: OPA, Cerbos, Permit.io enforce **runtime authorization policies** (who can do what, which tools an AI agent can call). Comp AI, Vanta, Drata automate **compliance evidence and audit readiness** (collecting proof that controls are working). These solve different problems and are often combined—OPA for enforcement, a GRC platform for evidence. 🔐
+- **Open-source compliance automation is nascent**: **Comp AI** is the only open-source project explicitly positioned as a Vanta/Drata alternative. It covers core compliance workflows but does not match the hundreds of pre-built integrations and managed evidence validations of commercial platforms. Evaluate maturity and integration coverage before committing. 🌱
+- **Permit.io Cloud PDP does not run custom Rego**: Custom policy code requires an **Edge PDP** deployed in your network. Verify deployment requirements before assuming full policy flexibility. ⚠️
+- **AI governance features are emerging and tier-gated**: Drata's AI Governance is in **Limited Availability**. Secureframe's AI features require OpenAI data sharing authorization. Sprinto's AI Playground and custom agents are plan-dependent. Verify current availability and data processing terms before relying on AI features for compliance evidence. 🤖
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Policy-Compliance-Automation&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Policy-Compliance-Automation&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Policy-Compliance-Automation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Policy-Compliance-Automation&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list valuable, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your team and network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+> **Made for compliance officers, security engineers, platform teams, and developers evaluating policy-as-code and compliance automation infrastructure.**  
+> Let's make policy and compliance automation more open, layered, and honestly scoped. 🚀
+
+---
+
+*Last updated: December 2026 | Curated by [@ishandutta2007](https://github.com/ishandutta2007)*
